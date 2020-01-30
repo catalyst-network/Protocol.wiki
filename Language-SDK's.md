@@ -21,7 +21,7 @@ https://github.com/catalyst-network/protocol-sdk-php
 ## Python
 https://github.com/catalyst-network/protocol-sdk-python
 
-##Java
+## Java
 https://github.com/catalyst-network/protocol-sdk-java
 
 If you don't see the language you want don't fear!! Protobuff has many third party language plugins you can see here
