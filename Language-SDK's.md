@@ -24,6 +24,8 @@ https://github.com/catalyst-network/protocol-sdk-python
 ## Java
 https://github.com/catalyst-network/protocol-sdk-java
 
+## Others
+
 If you don't see the language you want don't fear!! Protobuff has many third party language plugins you can see here
 https://github.com/protocolbuffers/protobuf/blob/master/docs/third_party.md
 
